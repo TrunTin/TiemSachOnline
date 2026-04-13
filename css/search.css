@@ -1,0 +1,60 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.pdf-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch; /* Đảm bảo các card trong 1 hàng cao bằng nhau */
+}
+
+/* --- Tùy chỉnh Card --- */
+.card {
+  width: 18rem;
+  display: flex;
+  flex-direction: column; /* Xếp nội dung theo chiều dọc */
+  margin: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column; /* Xếp nội dung card-body theo chiều dọc */
+  flex: 1; /* Giãn body để lấp đầy card */
+  padding: 15px;
+}
+
+/* --- Ảnh bìa (Cố định khung) --- */
+.card-img-top-custom {
+  width: 100%;
+  height: 250px; /* Chiều cao cố định cho ảnh */
+  object-fit: cover; /* Cắt ảnh đẹp không bị méo */
+  object-position: center;
+}
+
+/* --- Giới hạn mô tả để không làm vỡ layout --- */
+.card-text {
+  height: 100px; /* Chiều cao cố định cho phần mô tả */
+  overflow: hidden; /* Ẩn chữ thừa */
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 4; /* Hiện tối đa 4 dòng */
+  -webkit-box-orient: vertical;
+  margin-bottom: 10px;
+}
+
+/* --- Đẩy các nút Open/Download xuống đáy --- */
+.mt-auto {
+  margin-top: auto; /* Đẩy phần div chứa nút xuống đáy */
+}
+
+/* --- Các thiết lập khác --- */
+.category .list-group {
+  width: 200px;
+}
+
+.nd {
+  text-decoration: none;
+}

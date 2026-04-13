@@ -1,0 +1,66 @@
+body {
+  background-color: #f8f9fa;
+}
+
+/* Cấu trúc cha d-flex */
+.pdf-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+
+/* Phần hiển thị danh mục bên phải */
+.category {
+  width: 250px;
+  flex-shrink: 0;
+  margin-left: 30px;
+}
+
+.category .list-group {
+  width: 100%;
+}
+
+/* Card */
+.card {
+  width: 18rem;
+  display: flex;
+  flex-direction: column;
+  margin: 10px;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 15px;
+}
+
+.card-img-top-custom {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.toggle-link {
+  cursor: pointer;
+  color: #0d6efd;
+  font-weight: bold;
+  font-size: 0.9em;
+}
+.card-text {
+  overflow: visible;
+  margin-bottom: 10px;
+  display: block; /* Quan trọng: thay vì -webkit-box */
+}
+
+.mt-auto {
+  margin-top: auto;
+}
+.nd {
+  text-decoration: none;
+}
+
+.more-text {
+  display: none;
+}
